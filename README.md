@@ -2,6 +2,7 @@
 
 Personal website.
 
-- `index.html` – the live site (single file, photo embedded, works as-is with GitHub Pages)
-- `nikol-photo.jpg` – the hero photo as a separate file
+- `index.html` – the live site (works as-is with GitHub Pages; pictures are in `assets/`)
+- `nikol-photo.jpg` – the picture shown when the page is shared
 - `archive/full-site-with-beneath-the-role.html` – earlier, larger version that also covered Beneath the Role
+- `assets/` – the cut-out photo and artwork used on the page
