@@ -186,7 +186,7 @@ section.tint { background: var(--tint); }
 .tissue strong { color: var(--white); }
 .grows { margin-top: 40px; }
 .grows h3 { font-size: 1.4rem; margin-bottom: 8px; }
-.fails-label { margin-top: 28px; font-weight: 700; color: var(--forest); }
+.fails-label { margin-top: 44px; font-size: clamp(2rem, 4.6vw, 3rem); font-weight: 700; color: var(--forest); }
 .fixes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 12px; }
 .fixes div { background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; display: grid; gap: 4px; align-content: start; }
 .fixes h3 { font-size: 1.1rem; }
@@ -423,7 +423,8 @@ footer a{color:var(--forest);font-weight:600}
   .spot{height:430px;margin:0;border-radius:24px 170px 22px 185px/180px 24px 200px 26px}
 }
 @media (min-width:1000px){
-  .spot{--k:calc(var(--zoom) * 1.12);height:440px}
+  .spot{--k:calc(var(--zoom) * 1.12);height:330px}
+  .piece{max-width:860px;margin-inline:auto}
   .spot h3{font-size:1.65rem}
   .spot p{font-size:1rem}
 }
@@ -465,6 +466,7 @@ body.art-dark .onart .mission::after{background:#FFD470}
 body.art-dark .portrait .blob{background:#F7F5F0}
 body.art-dark .portrait svg{fill:#F7F5F0}
 
+body.art-dark .onart h2.fails-label{color:#FFD470}
 body.art-dark .onart :is(a,button):focus-visible{outline-color:#FFD470}
 </style>
 </head>
@@ -556,7 +558,7 @@ body.art-dark .onart :is(a,button):focus-visible{outline-color:#FFD470}
           <h3>As the business grows, the lack of connective tissue becomes more and more visible.</h3>
           <p>New people join, meetings multiply, following up becomes impossible, and things fall through the cracks.</p>
         </div>
-        <p class="fails-label reveal">Solutions that fail:</p>
+        <h2 class="fails-label reveal">Solutions that fail</h2>
         </div>
       <div class="piece">
             <img class="art" src="assets/art-shapes-wide.webp" width="1260" height="820" alt="" loading="lazy">
